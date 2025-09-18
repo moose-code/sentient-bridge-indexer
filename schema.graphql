@@ -1,0 +1,21 @@
+type BridgeContract_BridgeEvent {
+  id: ID!
+  leafType: BigInt!
+  originNetwork: BigInt!
+  originAddress: String!
+  destinationNetwork: BigInt!
+  destinationAddress: String!
+  amount: BigInt!
+  metadata: String!
+  depositCount: BigInt!
+}
+
+type BridgeContract_ClaimEvent {
+  id: ID!
+  globalIndex: BigInt!
+  originNetwork: BigInt!
+  originAddress: String!
+  destinationAddress: String!
+  amount: BigInt!
+}
+
